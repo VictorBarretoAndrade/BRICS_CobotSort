@@ -14,6 +14,8 @@ actions.
 > **This is a simulation.** All results below come from MuJoCo. Nothing here was run on a real robot,
 > and none of the numbers should be read as real-hardware performance. Full video: [`media/demo.mp4`](media/demo.mp4).
 
+**On Hugging Face:** the trained detector, [VictorGoncalves/cobotsort-yolo11n-cubes](https://huggingface.co/VictorGoncalves/cobotsort-yolo11n-cubes), and the synthetic images it was trained and evaluated on, [VictorGoncalves/cobotsort-synthetic-cubes](https://huggingface.co/datasets/VictorGoncalves/cobotsort-synthetic-cubes).
+
 ## What it does
 
 - **Sorts parts automatically (module B)**: scan → detect → plan → pick-and-place → re-scan to verify,
