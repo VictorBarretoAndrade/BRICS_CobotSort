@@ -5,6 +5,7 @@ into bins using a YOLO detector trained on synthetic data, a safety layer that b
 AI operator agent that turns plain-language work orders (Portuguese or English) into safe, validated robot
 actions.
 
+[![tests](https://github.com/VictorBarretoAndrade/BRICS_CobotSort/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/VictorBarretoAndrade/BRICS_CobotSort/actions/workflows/tests.yml)
 ![Simulation only](https://img.shields.io/badge/simulation-only-orange)
 ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)
 ![MuJoCo](https://img.shields.io/badge/physics-MuJoCo-informational)
@@ -242,7 +243,7 @@ Notes:
   `third_party/` and is not redistributed in this repository.
 - **Ultralytics YOLO11**, AGPL-3.0. This project trains and runs Ultralytics models and ships a fine-tuned
   checkpoint (`models/cobotsort_yolo11n.pt`), so it is distributed under AGPL-3.0 as well
-  (`pyproject.toml`): if you modify it and offer it to others, including over a network, you must share
+  ([LICENSE](LICENSE)): if you modify it and offer it to others, including over a network, you must share
   your source under the same license. Closed-source use would need an Ultralytics Enterprise License.
 - **PyQt6**, GPL-3.0, for the optional operator GUI (`pip install -e ".[gui]"`).
 - Also used: PyTorch, OpenCV, NumPy, SciPy, imageio/FFmpeg, the Anthropic Python SDK, matplotlib.
